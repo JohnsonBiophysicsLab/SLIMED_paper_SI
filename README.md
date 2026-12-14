@@ -6,7 +6,8 @@ analyses. Each analysis has its own folder with the same layout:
 ```
 <analysis>/
 ├── <analysis>.ipynb   notebook that regenerates every figure of the analysis
-├── data/              packed simulation results the notebook reads
+├── data/              packed simulation results the notebook reads (<run>.npz), each with the
+│                      SLIMED input file of its run (<run>.params)
 └── figures/           the figures the notebook writes
 ```
 
@@ -23,14 +24,17 @@ fluctuation_evaluation/
 ├── fluctuation_evaluation.ipynb
 ├── data/
 │   ├── no_stretching.npz        box area free at zero tension (panel A)
-│   └── with_stretching.npz      box area fixed (panel B)
+│   ├── no_stretching.params
+│   ├── with_stretching.npz      box area fixed (panel B)
+│   └── with_stretching.params
 └── figures/
     ├── spatial_fluctuations.png
     └── temporal_fluctuations.png
 ```
 
-Each `.npz` holds the membrane height field of one run (`heights_nm[frame, iy, ix]`), the parameters the
-notebook needs, and the full text of the SLIMED input file (`input_params`).
+Each `.npz` holds the membrane height field of one run (`heights_nm[frame, iy, ix]`) and the parameters the
+notebook needs. The `.params` beside it is the exact SLIMED input file of that run, to rerun the simulation;
+the notebook does not read it.
 
 ## Regenerating the figures
 
