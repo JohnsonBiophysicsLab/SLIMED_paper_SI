@@ -15,7 +15,33 @@ analyses. Each analysis has its own folder with the same layout:
 
 | folder | what it shows |
 |---|---|
+| [`workflow_overview/`](workflow_overview/) | One-figure overview of the SLIMED workflow: the subdivision-limit-surface method, what is added to it (Brownian dynamics; edge flips), its validation against the theory of thermal fluctuations, and its application to high-curvature shapes. Figures only. |
 | [`fluctuation_evaluation/`](fluctuation_evaluation/) | Thermal fluctuations of a flat membrane against theory: the height spectrum ⟨\|h_q\|²⟩ (spatial) and the relaxation rate Γ(q) of the height modes (temporal), without and with area stretching. |
+
+### `workflow_overview/`
+
+```
+workflow_overview/
+└── figures/
+    ├── slimed_workflow.png      the overview figure
+    ├── slimed_workflow.pdf      the same, as PDF
+    └── panels/                  every picture of the overview on its own, numbered in reading order
+        ├── 1_method_control_mesh.png
+        ├── 1_method_limit_surface.png
+        ├── 2_physics_brownian_dynamics.png
+        ├── 3_numerics_edge_flip.png
+        ├── 4_validation_spatial_fluctuations.png
+        ├── 4_validation_temporal_fluctuations.png
+        ├── 5_application_bud_048ms.png
+        ├── 5_application_bud_144ms.png
+        └── 5_application_bud_281ms.png
+```
+
+This folder holds figures only. The two validation panels are the run without area stretching of
+[`fluctuation_evaluation/`](fluctuation_evaluation/), the modes the mesh resolves. The sheet under "Brownian
+dynamics" is one frame of that run with its heights drawn 2.6 times enlarged; the control mesh and its limit
+surface are an illustration. The three bud pictures are frames of one simulation of a protein lattice assembling
+on a membrane, at 48, 144 and 281 ms, and share one scale (4.96 pixels per nm).
 
 ### `fluctuation_evaluation/`
 
