@@ -28,8 +28,8 @@ workflow_overview/
     └── panels/                  every picture of the overview on its own, numbered in reading order
         ├── 1_method_control_mesh.png
         ├── 1_method_limit_surface.png
-        ├── 2_physics_brownian_dynamics.png
-        ├── 3_numerics_edge_flip.png
+        ├── 2_brownian_dynamics.png
+        ├── 3_edge_flip.png
         ├── 4_validation_spatial_fluctuations.png
         ├── 4_validation_temporal_fluctuations.png
         ├── 5_application_bud_048ms.png
